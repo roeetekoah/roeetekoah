@@ -7,7 +7,7 @@
 <p align="left"><a href="assets/CV.pdf">CV ↗</a>  ·  <a href="https://linkedin.com/in/roeet">LinkedIn ↗</a>  ·  <a href="mailto:roeetekoah@gmail.com">Email ↗</a><br>
 <sub>Background: JSOF · Matzov · Mobileye · Raviv Research Group<br>Computer Science B.Sc. @ the Hebrew University of Jerusalem.</sub></p>
 <p><strong>Research, academic &amp; personal projects.</strong><br>My professional experience is documented separately in my <a href="assets/CV.pdf">CV</a> and <a href="https://linkedin.com/in/roeet">LinkedIn</a>.</p>
-<p><a href="#-research--scientific-software">Research</a> · <a href="#quantum-computation">Quantum</a> · <a href="#computational-biology--genomics">Genomics</a> · <a href="#systems--programming-languages">Systems</a> · <a href="#machine-learning">Machine learning</a> · <a href="#imaging--signal-processing">Imaging &amp; signals</a> · <a href="#-course-collections">Courses</a></p>
+<p><a href="#-research--scientific-software">Research</a> · <a href="#quantum-computation">Quantum</a> · <a href="#computational-biology--genomics">Genomics</a> · <a href="#operating-systems">Systems</a> · <a href="#machine-learning">Machine learning</a> · <a href="#imaging--signal-processing">Imaging &amp; signals</a> · <a href="#-course-collections">Courses</a></p>
 
 ## ↗ Research & Scientific Software
 
@@ -58,7 +58,7 @@
 <tr><td width="33.33%" valign="top"><p><strong><a href="https://github.com/roeetekoah/short-read-aligner">Short-read aligner</a></strong><br>Seed-and-extend read mapping, with a reference implementation and benchmark experiments.</p></td><td width="33.33%" valign="top"><p><strong><a href="https://github.com/roeetekoah/phylogenetic-inference">Phylogenetic Inference &amp; Ancestral Reconstruction</a></strong><br>Evolutionary tree inference and ancestral reconstruction, comparing likelihood, error, and sitewise uncertainty.</p></td><td width="33.33%" valign="top"><p><strong><a href="https://github.com/roeetekoah/cpg-island-prediction">CpG Island Prediction with HMMs</a></strong><br>Two hidden Markov decoders predict CpG islands from their surrounding DNA sequence.</p></td></tr>
 <tr><td width="33.33%" valign="bottom"><sub>Python · Algorithms · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/short-read-aligner" title="Explore repository ↗">Code</a></sub></td><td width="33.33%" valign="bottom"><sub>Python · Probabilistic inference · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/phylogenetic-inference" title="Explore repository ↗">Code</a></sub></td><td width="33.33%" valign="bottom"><sub>Python · Sequence models · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/cpg-island-prediction">Code</a></sub></td></tr></tbody></table>
 
-## Systems & programming languages
+## Operating systems
 
 <table width="100%"><tbody id="field-threads"><tr><td rowspan="2" width="28%" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/os-scheduling-dark.svg">
