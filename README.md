@@ -113,7 +113,7 @@
 <tr><td width="120" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/collection-language-dark.svg">
 <img src="assets/collection-language-light.svg" width="96" alt="">
-</picture></td><td valign="top"><strong>Language &amp; software</strong><br>NLP · Object-oriented design · Databases<br><sub><a href="https://github.com/roeetekoah/dependency-parsing">Language models</a>, <a href="https://github.com/roeetekoah/sjava-verifier">Sjava verifier</a>, <a href="https://github.com/roeetekoah/object-oriented-design/tree/main/pepse">PEPSE</a>, and <a href="https://github.com/roeetekoah/database-labs">query processing</a>.</sub></td></tr>
+</picture></td><td valign="top"><strong>Language &amp; software</strong><br>NLP · Object-oriented design · Databases<br><sub><a href="https://github.com/roeetekoah/nlp-coursework/tree/main/pos-tagging">POS tagging</a>, <a href="https://github.com/roeetekoah/dependency-parsing">dependency parsing</a>, <a href="https://github.com/roeetekoah/sjava-verifier">Sjava verifier</a>, <a href="https://github.com/roeetekoah/object-oriented-design/tree/main/pepse">PEPSE</a>, and <a href="https://github.com/roeetekoah/database-labs">query processing</a>.</sub></td></tr>
 <tr><td width="120" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/collection-vision-dark.svg">
 <img src="assets/collection-vision-light.svg" width="96" alt="">
