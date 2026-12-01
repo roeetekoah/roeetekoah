@@ -109,7 +109,7 @@
 <tbody><tr><td width="120" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/collection-life-dark.svg">
 <img src="assets/collection-life-light.svg" width="96" alt="">
-</picture></td><td valign="top"><strong>Life sciences</strong><br>Computational biology · Genomics<br><sub><a href="https://github.com/roeetekoah/cpg-island-prediction">Sequence models</a>, <a href="https://github.com/roeetekoah/phylogenetic-inference">phylogenetic inference</a>, sampling, and <a href="https://github.com/roeetekoah/library-complexity">statistical analysis</a>.</sub></td></tr>
+</picture></td><td valign="top"><strong>Life sciences</strong><br>Computational biology · Genomics<br><sub><a href="https://github.com/roeetekoah/cpg-island-prediction">Sequence models</a>, <a href="https://github.com/roeetekoah/phylogenetic-inference">phylogenetic inference</a>, <a href="https://github.com/roeetekoah/computational-biology-labs/tree/main/change-point-segmentation">change-point segmentation</a>, and <a href="https://github.com/roeetekoah/library-complexity">statistical analysis</a>.</sub></td></tr>
 <tr><td width="120" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/collection-language-dark.svg">
 <img src="assets/collection-language-light.svg" width="96" alt="">
