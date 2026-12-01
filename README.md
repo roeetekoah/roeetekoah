@@ -64,7 +64,7 @@
 <source media="(prefers-color-scheme: dark)" srcset="assets/os-scheduling-dark.svg">
 <img src="assets/os-scheduling-light.svg" width="100%" alt="Three threads rotating across six CPU time slices">
 </picture></td><td valign="top"><p><strong><a href="https://github.com/roeetekoah/operating-systems/tree/main/threads">Preemptive User-Level Threads</a></strong><br>A timer interrupts running C++ code so the scheduler can switch stacks and give the next runnable thread a turn.</p></td></tr>
-<tr><td valign="bottom"><sub>C++ · Linux · <a href="https://github.com/roeetekoah/operating-systems/tree/main/threads">Code</a> · <a href="https://github.com/roeetekoah/operating-systems">Operating Systems Labs</a></sub></td></tr></tbody></table>
+<tr><td valign="bottom"><sub>C++ · Linux · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/operating-systems/tree/main/threads">Code</a> · <a href="https://github.com/roeetekoah/operating-systems">Operating Systems Labs</a></sub></td></tr></tbody></table>
 <table width="100%"><tbody><tr><td width="50.00%" valign="top" id="field-mapreduce"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/os-mapreduce-dark.svg">
 <img src="assets/os-mapreduce-light.svg" width="100%" alt="HTTP status codes grouped by class and counted independently">
@@ -73,7 +73,7 @@
 <img src="assets/os-vm-light.svg" width="100%" alt="Page zero restored from swap into a physical frame">
 </picture></td></tr>
 <tr><td width="50.00%" valign="top"><p><strong><a href="https://github.com/roeetekoah/operating-systems/tree/main/mapreduce">Shared-Memory MapReduce</a></strong><br>Workers map inputs, group matching keys, and run reducers concurrently. A client can track progress as each group completes.</p></td><td width="50.00%" valign="top"><p><strong><a href="https://github.com/roeetekoah/operating-systems/tree/main/virtual-memory">Virtual Memory Simulator</a></strong><br>Follow a virtual address through a multilevel page table, then see an evicted value restored to RAM.</p></td></tr>
-<tr><td width="50.00%" valign="bottom"><sub>C++ · Concurrency · <a href="https://github.com/roeetekoah/operating-systems/tree/main/mapreduce">Code</a></sub></td><td width="50.00%" valign="bottom"><sub>C++ · Paging · <a href="https://github.com/roeetekoah/operating-systems/tree/main/virtual-memory">Code</a></sub></td></tr></tbody></table>
+<tr><td width="50.00%" valign="bottom"><sub>C++ · Concurrency · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/operating-systems/tree/main/mapreduce">Code</a></sub></td><td width="50.00%" valign="bottom"><sub>C++ · Paging · <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grade-metadata-100-dark.svg"><img src="assets/grade-metadata-100-light.svg" width="69" height="14" align="absmiddle" alt="Grade 100/100"></picture> · <a href="https://github.com/roeetekoah/operating-systems/tree/main/virtual-memory">Code</a></sub></td></tr></tbody></table>
 
 ## Machine learning
 
