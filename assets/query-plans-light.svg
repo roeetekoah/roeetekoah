@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img">
+<title>Two query plans for finding the winners at each movie rating</title><rect width="500" height="200" rx="12" fill="#eaf4f0"/>
+<g font-family="Arial,sans-serif" fill="#234e48"><text x="30" y="33" font-size="13" letter-spacing="2">POSTGRESQL EXECUTION PLANS</text>
+<g font-family="Georgia,serif" font-size="31"><text x="30" y="93">100.8 s</text><text x="277" y="93" fill="#087c66">12.1 ms</text></g>
+<path d="M168 82H243l-10 -7m10 7-10 7" fill="none" stroke="#adc6bd" stroke-width="2"/>
+<g fill="none" stroke-width="2"><path d="M33 125h77q23 0 23 13t-23 13H45q-12 0-12-11" stroke="#42768b"/><path d="M102 133l10-8-10-6" stroke="#42768b"/>
+<path d="M281 124h54l30 15h46m-130 11h54l30-11" stroke="#087c66"/></g>
+<g font-size="15"><text x="30" y="180">Repeated scans</text><text x="277" y="180">Aggregate and join</text></g></g></svg>
