@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-labelledby="title desc">
+  <title id="title">Diffusion personalization</title>
+  <desc id="desc">A cloud of noise resolves into the outline of a wiry-muzzled terrier.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#24413b"/><stop offset="1" stop-color="#102624"/></linearGradient>
+  </defs>
+  <rect width="500" height="200" rx="14" fill="#102624"/>
+  <path d="M0 0H183C196 60 165 108 91 117C55 121 19 106 0 92Z" fill="url(#field)"/>
+  <text x="32" y="31" fill="#9dbbb3" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">DIFFUSION PERSONALIZATION</text>
+  <g fill="#91b9cc">
+    <path d="M63 106h5v5h-5zm27-25h7v7h-7zm-9 56h4v4h-4zm34-78h4v4h-4zm3 51h8v8h-8zm20 43h5v5h-5zm14-68h5v5h-5zm24 33h6v6h-6z" opacity=".68"/>
+    <path d="M65 131h3v3h-3zm39-29h4v4h-4zm41 21h4v4h-4zm19-49h3v3h-3zm25 33h5v5h-5zm13 23h4v4h-4z" opacity=".40"/>
+    <circle cx="104" cy="131" r="2.5"/><circle cx="137" cy="73" r="2.8"/><circle cx="159" cy="107" r="2.5"/><circle cx="199" cy="94" r="2.6"/>
+  </g>
+  <path d="M208 116Q223 115 235 105M221 130Q235 127 246 119M231 98Q238 96 246 90" fill="none" stroke="#91b9cc" opacity=".75" stroke-width="2.5" stroke-linecap="round"/>
+  <g transform="translate(5 2)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M248 161Q263 147 268 129Q266 112 274 93Q279 81 288 76Q300 64 315 64L321 57L324 63L331 57L332 64Q350 66 360 82L369 95Q375 100 392 103L411 104Q417 106 414 113L409 119L416 120L404 129L410 129L397 136L396 143L387 141L379 150L373 146L365 151L361 145L354 142Q342 152 338 166" fill="#65dec0" fill-opacity=".06" stroke="#65dec0" stroke-width="3.7"/>
+    <path d="M286 79Q297 69 312 77Q314 86 308 94L292 110L281 91Q278 83 286 79Z" fill="#91b9cc" fill-opacity=".18" stroke="#91b9cc" stroke-width="2.9"/>
+    <path d="M338 87Q346 80 354 88L360 98Q350 103 340 100Q335 96 338 87Z" fill="#91b9cc" fill-opacity=".35"/>
+    <circle cx="350" cy="92" r="3.2" fill="#edf7f2"/>
+    <path d="M404 105L414 106Q419 108 415 115L411 118Q406 113 404 105Z" fill="#edf7f2"/>
+    <path d="M403 121Q394 124 386 122M390 128L379 135M383 128L373 133M298 133L292 141M304 132L301 139M336 84L342 79L350 80" fill="none" stroke="#65dec0" stroke-width="2"/>
+  </g>
+</svg>
