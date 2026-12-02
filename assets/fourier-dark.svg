@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125" role="img" aria-labelledby="title desc">
   <title id="title">Audio watermark</title>
   <desc id="desc">A sound waveform gives way to the recovered watermark’s frequency sweep.</desc>
   <defs>
     <linearGradient id="field" x2="1" y2="1"><stop stop-color="#24413b"/><stop offset="1" stop-color="#102624"/></linearGradient>
   </defs>
-  <rect width="500" height="200" rx="14" fill="#102624"/>
-  <path d="M0 0H183C196 60 165 108 91 117C55 121 19 106 0 92Z" fill="url(#field)"/>
-  <text x="32" y="31" fill="#9dbbb3" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">AUDIO WATERMARK</text>
+  <rect width="500" height="125" rx="14" fill="#102624"/>
+  <path d="M14 0H183C196 38 165 68 91 74C55 76 19 67 0 58V14Q0 0 14 0Z" fill="url(#field)"/>
   <g stroke-linecap="round" fill="none">
-    <path d="M42 111H204" stroke="#91b9cc" opacity=".34"/>
-    <path d="M51 108v6m10-12v18m10-29v40m10-45v50m10-39v28m10-54v80m10-64v48m10-42v36m10-76v116m10-91v66m10-52v38m10-49v60m10-40v20m10-15v10m10-8v6" stroke="#91b9cc" stroke-width="3.6"/>
-    <path d="M195 111H221" stroke="#9dbbb3" stroke-width="2" stroke-dasharray="1 7"/>
-    <path d="M226 111C243 111 250 67 272 67S308 153 332 153S374 67 396 67S434 111 456 111" stroke="#65dec0" stroke-width="4.7"/>
+    <path d="M26 49H205" stroke="#91b9cc" opacity=".34"/>
+    <path d="M38 47v4M49 43v12M60 36v26M71 33v32M82 40v18M93 24v50M104 34v30M115 38v22M126 12v74M137 28v42M148 37v24M159 30v38M170 43v12M181 46v6M192 47v4" stroke="#91b9cc" stroke-width="3.6"/>
+    <path d="M205 49H269" stroke="#9dbbb3" stroke-width="2" stroke-dasharray="1 7"/>
+    <path d="M278 49C292 49 298 20 316 20S346 77 366 77S401 20 419 20S451 49 469 49" stroke="#65dec0" stroke-width="4.7"/>
   </g>
-  <circle cx="272" cy="67" r="8" fill="#f1a36f" opacity=".19"/>
-  <circle cx="272" cy="67" r="3.6" fill="#f1a36f"/>
+  <circle cx="316" cy="20" r="8" fill="#f1a36f" opacity=".19"/>
+  <circle cx="316" cy="20" r="3.6" fill="#f1a36f"/>
+  <g font-family="Arial,sans-serif" fill="#c2dcd5" text-anchor="middle" font-size="17"><text x="115" y="112">Audio signal</text><text x="374" y="112">Hidden tone</text></g>
 </svg>

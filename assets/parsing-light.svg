@@ -1,6 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img"><title>Dependency parsing — conceptual illustration</title>
-<defs><linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce9df"/><stop offset="1" stop-color="#eef3ee"/></linearGradient>
-<marker id="arrow" markerWidth="6" markerHeight="6" refX="5.4" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#0f826f"/></marker></defs>
-<rect width="500" height="200" rx="14" fill="#eef3ee"/>
-<path d="M0 0H183C196 60 165 108 91 117C55 121 19 106 0 92Z" fill="url(#field)"/>
-<text x="32" y="31" fill="#58766f" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">SENTENCE → TREE</text><path d="M184 135C172 49 83 56 64 135M184 135C224 2 390 15 424 135M424 135C399 88 328 91 305 135" fill="none" stroke="#0f826f" stroke-width="3.3" stroke-linecap="round" marker-end="url(#arrow)"/><text x="101" y="69" fill="#0f826f" font-family="Georgia,serif" font-size="14" font-style="italic">subject</text><text x="315" y="47" fill="#0f826f" font-family="Georgia,serif" font-size="14" font-style="italic">object</text><circle cx="184" cy="135" r="18" fill="#cc7b4f" opacity=".14"/><circle cx="184" cy="135" r="4" fill="#cc7b4f"/><text x="64" y="169" fill="#173f3b" font-family="Georgia,serif" font-size="22" text-anchor="middle">Models</text><text x="184" y="169" fill="#cc7b4f" font-family="Georgia,serif" font-size="22" text-anchor="middle">reveal</text><text x="305" y="169" fill="#173f3b" font-family="Georgia,serif" font-size="22" text-anchor="middle">hidden</text><text x="424" y="169" fill="#173f3b" font-family="Georgia,serif" font-size="22" text-anchor="middle">structure</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125" role="img">
+  <title>Dependency tree for the sentence "Models reveal hidden structure"</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#dce9df"/><stop offset="1" stop-color="#eef3ee"/></linearGradient>
+    <marker id="arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#0f826f"/></marker>
+  </defs>
+  <rect width="500" height="125" rx="12" fill="#eef3ee"/>
+  <path d="M0 12Q0 0 12 0H183C197 42 158 82 91 83C58 84 24 79 0 63Z" fill="url(#field)"/>
+  <g fill="none" stroke="#0f826f" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M185 78C167 33 88 33 68 78"/>
+    <path d="M185 78C220 17 400 17 435 78"/>
+    <path d="M416 78C398 47 331 47 304 78"/>
+  </g>
+  <circle cx="185" cy="78" r="11" fill="#a74b21" opacity=".18"/>
+  <circle cx="185" cy="78" r="4" fill="#a74b21"/>
+  <g text-anchor="middle" font-family="Georgia,serif">
+    <g font-size="17" font-style="italic" fill="#0f826f">
+      <text x="127" y="35">subject</text>
+      <text x="310" y="23">object</text>
+    </g>
+    <g font-size="21" fill="#173f3b">
+      <text x="68" y="106">Models</text>
+      <text x="185" y="106" fill="#a74b21">reveal</text>
+      <text x="304" y="106">hidden</text>
+      <text x="425" y="106">structure</text>
+    </g>
+  </g>
+</svg>

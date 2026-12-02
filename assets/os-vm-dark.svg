@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125" role="img">
 <title>Page zero returns from swap to the only data frame</title>
-<rect width="500" height="200" rx="12" fill="#102427"/>
-<g fill="#c2dcd5" font-family="Arial,sans-serif"><text x="32" y="38" font-size="14" letter-spacing="2">PAGE RESTORATION</text>
-<text x="36" y="86" font-size="18">Swap</text><text x="323" y="86" font-size="18">RAM</text>
-<rect x="34" y="99" width="110" height="54" rx="5" fill="none" stroke="#6b8c89" stroke-width="2"/>
-<rect x="319" y="99" width="142" height="54" rx="5" fill="none" stroke="#66d4b5" stroke-width="2"/>
-<text x="89" y="132" text-anchor="middle" font-family="Georgia,serif" font-size="22">page 0</text>
-<text x="390" y="132" text-anchor="middle" font-family="Georgia,serif" font-size="22">frame 1</text>
-<path d="M161 126H302m-10 -7 10 7-10 7" stroke="#66d4b5" stroke-width="3" fill="none"/></g></svg>
+<rect width="500" height="125" rx="12" fill="#102427"/>
+<g fill="#c2dcd5" text-anchor="middle">
+<g font-family="Arial,sans-serif" font-size="16"><text x="99" y="32">Swap</text><text x="401" y="32">RAM</text></g>
+<g fill="none" stroke-width="2"><rect x="35" y="47" width="128" height="52" rx="6" stroke="#8bb6c7"/><rect x="337" y="47" width="128" height="52" rx="6" stroke="#71d1b6"/></g>
+<g font-family="Georgia,serif" font-size="22"><text x="99" y="80">page 0</text><text x="401" y="80">frame 1</text></g>
+<path d="M179 73h140m-10-7 10 7-10 7" fill="none" stroke="#71d1b6" stroke-width="2.5"/>
+<text x="250" y="58" fill="#71d1b6" font-family="Georgia,serif" font-size="17" font-style="italic">restore</text>
+</g></svg>

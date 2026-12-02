@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img"><title>MapReduce groups response codes by class before counting them</title>
-<rect width="500" height="200" rx="12" fill="#eaf4f0"/>
-<g fill="#234e48" font-family="Arial,sans-serif"><text x="32" y="38" letter-spacing="2" font-size="14">SHARED-MEMORY MAPREDUCE</text>
-<g font-size="18"><text x="36" y="69">Map</text><text x="190" y="69">Group</text><text x="362" y="69">Reduce</text></g>
-<g stroke="#92aba5" fill="none" stroke-width="2"><path d="M91 94 Q147 94 178 109M91 125 Q147 125 178 109M91 162H178M259 109H356M259 162H356"/></g>
-<g stroke="#087c66" fill="none" stroke-width="2"><rect x="179" y="92" width="80" height="34" rx="7"/><rect x="179" y="145" width="80" height="34" rx="7"/></g>
-<g font-family="Georgia,serif" font-size="24"><text x="36" y="101">200</text><text x="36" y="132">204</text><text x="36" y="169">404</text><text x="198" y="116">2xx</text><text x="198" y="169">4xx</text><text x="366" y="116">2</text><text x="366" y="169">1</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="125" viewBox="0 0 500 125" role="img">
+<title>MapReduce groups response codes by class before counting them</title>
+<rect width="500" height="125" rx="12" fill="#eaf4f0"/>
+<g fill="#234e48" text-anchor="middle">
+<g font-family="Arial,sans-serif" font-size="16"><text x="72" y="23">Map</text><text x="246" y="23">Group</text><text x="423" y="23">Reduce</text></g>
+<g fill="none" stroke-width="2">
+  <path d="M103 43C157 43 152 55 206 55M103 67C157 67 152 55 206 55M103 98H206M286 55H400M286 98H400" stroke="#86a6a0"/>
+  <g stroke="#087c66"><rect x="206" y="39" width="80" height="32" rx="6"/><rect x="206" y="82" width="80" height="32" rx="6"/></g>
+</g>
+<g font-family="Georgia,serif" font-size="21"><text x="72" y="49">200</text><text x="72" y="73">204</text><text x="72" y="104">404</text><text x="246" y="61">2xx</text><text x="246" y="104">4xx</text><text x="423" y="61">2</text><text x="423" y="104">1</text></g>
+</g></svg>
