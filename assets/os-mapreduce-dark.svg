@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="260" viewBox="0 0 500 260" role="img"><title>MapReduce groups response codes by class before counting them</title>
-<rect width="500" height="260" rx="12" fill="#102427"/>
-<g fill="#c2dcd5" font-family="Arial,sans-serif"><text x="32" y="40" letter-spacing="2" font-size="14">SHARED-MEMORY MAPREDUCE</text>
-<g font-size="17"><text x="36" y="80">Map</text><text x="190" y="80">Group</text><text x="362" y="80">Reduce</text></g>
-<g stroke="#6b8c89" fill="none" stroke-width="2"><path d="M84 111 Q148 111 178 129M84 157 Q142 157 178 129M84 202H178M259 129H356M259 202H356"/></g>
-<g stroke="#66d4b5" fill="none" stroke-width="2"><rect x="179" y="109" width="80" height="40" rx="7"/><rect x="179" y="182" width="80" height="40" rx="7"/></g>
-<g font-family="Georgia,serif" font-size="24"><text x="36" y="118">200</text><text x="36" y="164">204</text><text x="36" y="209">404</text><text x="198" y="136">2xx</text><text x="198" y="209">4xx</text><text x="366" y="136">2</text><text x="366" y="209">1</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img"><title>MapReduce groups response codes by class before counting them</title>
+<rect width="500" height="200" rx="12" fill="#102427"/>
+<g fill="#c2dcd5" font-family="Arial,sans-serif"><text x="32" y="38" letter-spacing="2" font-size="14">SHARED-MEMORY MAPREDUCE</text>
+<g font-size="18"><text x="36" y="69">Map</text><text x="190" y="69">Group</text><text x="362" y="69">Reduce</text></g>
+<g stroke="#6b8c89" fill="none" stroke-width="2"><path d="M91 94 Q147 94 178 109M91 125 Q147 125 178 109M91 162H178M259 109H356M259 162H356"/></g>
+<g stroke="#66d4b5" fill="none" stroke-width="2"><rect x="179" y="92" width="80" height="34" rx="7"/><rect x="179" y="145" width="80" height="34" rx="7"/></g>
+<g font-family="Georgia,serif" font-size="24"><text x="36" y="101">200</text><text x="36" y="132">204</text><text x="36" y="169">404</text><text x="198" y="116">2xx</text><text x="198" y="169">4xx</text><text x="366" y="116">2</text><text x="366" y="169">1</text></g></g></svg>

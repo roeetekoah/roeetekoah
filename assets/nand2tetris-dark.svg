@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img">
+<title>Nand2Tetris, from NAND gates through the Hack CPU to the Jack compiler and OS</title>
+<rect width="500" height="200" rx="12" fill="#102427"/>
+<text x="30" y="33" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#c2dcd5">NAND2TETRIS</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M132 100h57l-8-6m8 6-8 6m117-6h46l-8-6m8 6-8 6" stroke="#517571" stroke-width="2"/>
+  <g stroke="#71d1b6" stroke-width="3">
+    <path d="M36 85h22m-22 30h22m0-40h24a25 25 0 0 1 0 50H58z"/>
+    <circle cx="115" cy="100" r="8"/>
+  </g>
+  <g stroke="#8bb6c7" stroke-width="2.5">
+    <path d="M226 60v9m16-9v9m16-9v9m-32 62v9m16-9v9m16-9v9M202 84h9m-9 16h9m-9 16h9m62-32h9m-9 16h9m-9 16h9"/>
+    <rect x="211" y="69" width="62" height="62" rx="6"/>
+    <rect x="222" y="80" width="40" height="40" rx="3" stroke="#517571"/>
+  </g>
+  <rect x="359" y="69" width="94" height="62" rx="6" stroke="#71d1b6" stroke-width="2.5"/>
+  <path d="M360 84h92" stroke="#517571" stroke-width="1.5"/>
+  <path d="M372 96l10 9-10 9m18 0h13" stroke="#71d1b6" stroke-width="3"/>
+</g>
+<g fill="#8bb6c7"><circle cx="368" cy="77" r="2"/><circle cx="376" cy="77" r="2"/><circle cx="384" cy="77" r="2"/></g>
+<g fill="#c2dcd5" text-anchor="middle" font-family="Georgia,serif" font-size="20">
+  <text x="242" y="107">16</text>
+  <text x="80" y="174">Logic gates</text><text x="242" y="174">Hack CPU</text><text x="406" y="174">Compiler &amp; OS</text>
+</g>
+</svg>
