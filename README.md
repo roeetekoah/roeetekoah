@@ -7,7 +7,7 @@
 <p><strong>Research, academic &amp; personal projects</strong><br>
 B.Sc. in Computer Science, Hebrew University of Jerusalem</p>
 <p><strong>Professional experience</strong> · Security research and algorithm engineering<br>
-<a href="assets/CV.pdf">CV ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/roeet">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="mailto:roeetekoah@gmail.com">Email ↗</a></p>
+<a href="https://roeetekoah.com/">Website ↗</a> &nbsp;·&nbsp; <a href="assets/CV.pdf">CV ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/roeet">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="mailto:roeetekoah@gmail.com">Email ↗</a></p>
 <p><a href="#-research--scientific-software">Research</a> · <a href="#quantum-computation">Quantum</a> · <a href="#computational-biology--genomics">Genomics</a> · <a href="#computer-systems">Systems</a> · <a href="#machine-learning">Machine learning</a> · <a href="#imaging--signal-processing">Imaging &amp; signals</a> · <a href="#-course-collections">Courses</a></p>
 
 ## ↗ Research & Scientific Software
