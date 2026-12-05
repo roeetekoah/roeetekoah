@@ -65,7 +65,7 @@ B.Sc. in Computer Science, Hebrew University of Jerusalem</p>
 <source media="(prefers-color-scheme: dark)" srcset="assets/bind-dns-dark.svg">
 <img src="assets/bind-dns-light.svg" width="100%" align="absmiddle" alt="A poisoned DNS cache redirects a lookup">
 </picture></td><td valign="top"><p><strong><a href="https://github.com/roeetekoah/bind-dns-cache-poisoning">BIND DNS Cache Poisoning</a></strong><br>I implemented a DNS cache-poisoning exploit against a vulnerable BIND 9 resolver. In an isolated network, I verified that a separate client received an address I controlled.</p></td></tr>
-<tr><td valign="bottom" height="37"><sub>C · Vulnerability exploitation · Network security · <a href="https://github.com/roeetekoah/bind-dns-cache-poisoning/blob/main/case-study.md">Case study</a> · <a href="https://github.com/roeetekoah/bind-dns-cache-poisoning/blob/main/case-study.md#verification">Verification</a></sub></td></tr></tbody>
+<tr><td valign="bottom" height="37"><sub>C · Vulnerability exploitation · Network security · <a href="https://github.com/roeetekoah/bind-dns-cache-poisoning/tree/main/src">Code</a> · <a href="https://github.com/roeetekoah/bind-dns-cache-poisoning/blob/main/case-study.md">Case study</a> · <a href="https://github.com/roeetekoah/bind-dns-cache-poisoning/blob/main/case-study.md#verification">Verification</a></sub></td></tr></tbody>
 <tbody id="field-threads"><tr><td rowspan="2" width="40%" align="center" valign="middle"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/os-scheduling-dark.svg">
 <img src="assets/os-scheduling-light.svg" width="100%" align="absmiddle" alt="Three threads rotating across six CPU time slices">
